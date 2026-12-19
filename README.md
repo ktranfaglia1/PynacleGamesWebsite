@@ -57,3 +57,7 @@ PGApp/
 ## Author
 
 Designed and built by [Kyle Tranfaglia](https://github.com/ktranfaglia1).
+
+## License
+
+[MIT](LICENSE)
